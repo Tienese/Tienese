@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="840" height="190">
+  <rect width="840" height="190" fill="#FAFAFA" />
+  <rect x="12" y="12" width="816" height="166" fill="none" stroke="#111111" stroke-width="2" />
+  <line x1="12" y1="50" x2="828" y2="50" stroke="#111111" stroke-width="1.2" />
+
+  
+  <text x="28" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#111111" letter-spacing="1.5">SPEC // PROFILE-README</text>
+  <text x="812" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#333333">@TIENESE</text>
+
+  
+  <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#111111" letter-spacing="-0.5">NGUYỄN MINH TIẾN</text>
+  <text x="28" y="124" font-family="&#39;Hiragino Kaku Gothic ProN&#39;, &#39;Yu Gothic&#39;, &#39;Meiryo&#39;, sans-serif" font-size="14" font-weight="600" fill="#444444">日本語教師 × ソフトウェアツール制作  |  Japanese Educator &amp; Toolmaker</text>
+  <text x="28" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#555555">Turning classroom bottlenecks into print-first &amp; LMS software.</text>
+</svg>
