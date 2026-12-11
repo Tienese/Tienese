@@ -6,9 +6,7 @@
 
 <br/>
 
-> Buildings tools for my Japanese Teaching
-
-> Remove the friction between classroom <-> student with technology 
+> Building practical tools for Japanese teaching, removing friction classroom ⇔ student.
 
 ---
 
@@ -37,3 +35,9 @@ Every tool here was built to solve real bottlenecks/problems in my own teaching 
     </tr>
   </tbody>
 </table>
+
+<details>
+<summary><code>// 日本語サマリー</code></summary>
+<br/>
+ベトナムにて初級日本語（N5・N4）の指導および日本語学校進学面接対策を行いながら、授業準備や教材作成を効率化するローカルWebツール・LMS向け問題バンク生成ツールを開発しています。
+</details>
