@@ -6,12 +6,13 @@
 
 <br/>
 
-> Buildings tools for my Japanese Teaching 
+> Buildings tools for my Japanese Teaching
+
 > Remove the friction between classroom <-> student with technology 
 
 ---
 
-### `01` // Tool Inventory (Built & In Daily Use)
+### // Tool Inventory (Built & In Daily Use)
 
 Every tool here was built to solve real bottlenecks/problems in my own teaching workflow:
 
